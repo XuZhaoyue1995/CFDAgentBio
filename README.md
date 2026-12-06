@@ -1,7 +1,5 @@
 # CFDAgentBio
 
-![CFDAgentBio](https://cfdagent.org/assets/brand/cfdagentbio-logo.png)
-
 A research companion for CFD of biological flows that works in Claude and Codex: flows around, inside or driven by living systems. Author: **Zhaoyue Xu**.
 
 Affiliation: [Experimental Zoology Group, Wageningen University & Research (WUR)](https://www.wur.nl/en/chair-groups/experimental-zoology/contact), Netherlands.
