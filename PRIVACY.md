@@ -5,7 +5,7 @@ Prepared for CFDAgentBio 0.1.0 on 16 November 2026. Publisher: **Zhaoyue Xu**.
 ## The plugin package
 
 CFDAgentBio contains professional instructions, reference notes, manifests,
-documentation, and icon assets. It includes no publisher-operated server,
+and documentation. It includes no publisher-operated server,
 telemetry client, advertising, analytics, or separate account system.
 Installing the package does not by itself send project files or conversations
 to the publisher. The publisher has no automatic access to your host account

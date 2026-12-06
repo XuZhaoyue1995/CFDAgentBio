@@ -1,6 +1,6 @@
 # CFDAgentBio
 
-![CFDAgentBio](assets/logo.png)
+![CFDAgentBio](https://cfdagent.org/assets/brand/cfdagentbio-logo.png)
 
 A research companion for CFD of biological flows that works in Claude and Codex: flows around, inside or driven by living systems. Author: **Zhaoyue Xu**.
 
@@ -47,7 +47,7 @@ The skill and reference notes are written in English. You can discuss your proje
 
 ## What the plugin runs, sends and stores
 
-- CFDAgentBio contains instructions, reference notes, manifests, documentation, license text, and a PNG icon. The package has no executable code, conversion scripts, hooks, MCP server, background jobs, or telemetry client. Installing the package does not itself send project data to the author; host tools and external services process data under their own settings and policies.
+- CFDAgentBio contains instructions, reference notes, manifests, documentation, and license text. The package has no executable code, conversion scripts, hooks, MCP server, background jobs, or telemetry client. Installing the package does not itself send project data to the author; host tools and external services process data under their own settings and policies.
 - It relies on the host application's own tools. When your work calls for it, and within the permissions you grant, the agent may read and write files in your project, write helper scripts, run solvers, and use a scheduler such as Slurm on systems you have set up.
 - For substantive case work, it may create or update a working-notes file (usually `CFD_WORKLOG.md`) in your project.
 - The reference notes link to official documentation of third-party solvers and benchmark sources. The agent may open these links when it needs version-specific details.
